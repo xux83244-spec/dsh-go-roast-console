@@ -1,0 +1,7 @@
+node_modules/
+*.log
+roast-job.json
+roast-scan.json
+roast-scan-request.json
+roast-notice.json
+.DS_Store

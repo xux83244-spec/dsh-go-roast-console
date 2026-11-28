@@ -1,0 +1,68 @@
+{
+  "name": "local-roast",
+  "version": "0.11.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "开骂台",
+      "en": "Roast console"
+    },
+    "icon": "sparkle",
+    "wants": [
+      "draft"
+    ],
+    "contributes": {
+      "composer.actions": [
+        {
+          "id": "open-console",
+          "label": {
+            "zh": "开骂台",
+            "en": "Console"
+          },
+          "icon": "sparkle"
+        },
+        {
+          "id": "from-draft",
+          "label": {
+            "zh": "按草稿设置",
+            "en": "From draft"
+          },
+          "icon": "edit"
+        }
+      ],
+      "composer.strip": [
+        {
+          "id": "roast-state",
+          "icon": "sparkle",
+          "panel": "roast"
+        }
+      ],
+      "panels": [
+        {
+          "id": "roast",
+          "title": {
+            "zh": "开骂台",
+            "en": "Roast console"
+          },
+          "icon": "sparkle",
+          "placement": [
+            "chat.panel",
+            "features",
+            "session.tab"
+          ]
+        }
+      ]
+    }
+  }
+}
