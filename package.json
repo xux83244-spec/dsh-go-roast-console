@@ -1,6 +1,6 @@
 {
   "name": "local-roast",
-  "version": "0.11.0",
+  "version": "0.34.0",
   "private": true,
   "type": "module",
   "main": "lib/index.js",
@@ -33,6 +33,14 @@
           "icon": "sparkle"
         },
         {
+          "id": "add-private",
+          "label": {
+            "zh": "加私聊",
+            "en": "Add chat"
+          },
+          "icon": "edit"
+        },
+        {
           "id": "from-draft",
           "label": {
             "zh": "按草稿设置",
@@ -58,6 +66,18 @@
           "icon": "sparkle",
           "placement": [
             "chat.panel",
+            "features",
+            "session.tab"
+          ]
+        },
+        {
+          "id": "readlog",
+          "title": {
+            "zh": "已读",
+            "en": "Read receipts"
+          },
+          "icon": "read",
+          "placement": [
             "features",
             "session.tab"
           ]
